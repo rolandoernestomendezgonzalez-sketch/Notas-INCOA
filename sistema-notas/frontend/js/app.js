@@ -2,7 +2,7 @@
    Sistema de Notas · app.js  (token-based, sin cookies)
 ══════════════════════════════════════════════════════════════ */
 
-const API = "http://127.0.0.1:5000/api";
+const API = "https://sistema-notas-incoa.onrender.com/api/api";
 
 /* ── HTTP helpers ─────────────────────────────────────────── */
 async function http(method, path, body) {
